@@ -1,0 +1,13 @@
+/target/
+/roms/
+/captures/
+/msx-lab.ini
+*.rom
+*.dsk
+*.cas
+*.ppm
+
+*.exe
+*.tmp
+*.ROM
+*.zip
