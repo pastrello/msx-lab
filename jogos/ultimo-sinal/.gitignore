@@ -1,0 +1,7 @@
+/build/
+/tools/sjasmplus/
+/tools/sjasmplus.zip
+/tools/verify/target/
+*.sav
+*.state
+msx-lab.ini

@@ -1,0 +1,7 @@
+[package]
+name = "ultimo-sinal-check"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+msx-lab = { path = "../../../Emulador MSX", default-features = false }
+[workspace]
